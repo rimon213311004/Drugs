@@ -12,7 +12,8 @@ A full-stack Next.js application for an online medicine store with user authenti
 - Admin dashboard for managing products, users, and viewing stats
 - Image upload via Cloudinary
 - Responsive design with Tailwind CSS
-
+credit: email:admin
+password:!@#$2002rimon
 ## Tech Stack
 
 - **Framework:** Next.js 15 (App Router)
